@@ -1,0 +1,44 @@
+2025-12-22 21:51:41,814 - INFO - Iniciando extracciOn de datos
+2025-12-22 21:51:41,864 - INFO -   Dataset cargado: 8807 filas x 12 columnas
+
+2025-12-22 21:51:41,865 - INFO - show_id         object
+type            object
+title           object
+director        object
+cast            object
+country         object
+date_added      object
+release_year     int64
+rating          object
+duration        object
+listed_in       object
+description     object
+dtype: object
+2025-12-22 21:51:41,874 - INFO - None
+2025-12-22 21:51:41,876 - INFO -        release_year
+count   8807.000000
+mean    2014.180198
+std        8.819312
+min     1925.000000
+25%     2013.000000
+50%     2017.000000
+75%     2019.000000
+max     2021.000000
+2025-12-22 21:51:41,895 - INFO -  Datos transformados: 8,807 registros
+2025-12-22 21:51:41,896 - INFO -  Registros eliminados: 0
+
+2025-12-22 21:51:42,023 - INFO -  Base de datos netflix_titles creada.
+2025-12-22 21:51:42,024 - INFO -  Tablas creadas: contenido, paises, generos
+
+2025-12-22 21:51:42,024 - INFO - �Conexi�n exitosa a la base de datos!
+2025-12-22 21:51:43,288 - INFO -   Procesados: 1,000 registros...
+2025-12-22 21:51:44,384 - INFO -   Procesados: 2,000 registros...
+2025-12-22 21:51:45,531 - INFO -   Procesados: 3,000 registros...
+2025-12-22 21:51:46,662 - INFO -   Procesados: 4,000 registros...
+2025-12-22 21:51:47,859 - INFO -   Procesados: 5,000 registros...
+2025-12-22 21:51:48,942 - INFO -   Procesados: 6,000 registros...
+2025-12-22 21:51:49,996 - INFO -   Procesados: 7,000 registros...
+2025-12-22 21:51:51,051 - INFO -   Procesados: 8,000 registros...
+2025-12-22 21:51:51,941 - INFO - 
+ Datos cargados exitosamente: 8,807 registros
+
